@@ -1,0 +1,9 @@
+
+#To check eligible for vote
+
+
+a=int(input("enter a number"))
+if (a>=18):
+    print("eligible for voting")
+else:
+    print("not eligilible for vote")

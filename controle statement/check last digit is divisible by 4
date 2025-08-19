@@ -1,0 +1,12 @@
+
+#To check number is divisible by 4
+
+
+a =int(input("enter a number"))
+last_digit=a%10
+
+if last_digit%4==0:
+    print("last_digit is divisible by 4")
+else:
+    print("last_digit is not divisible by 4")
+

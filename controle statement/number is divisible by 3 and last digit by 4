@@ -1,0 +1,11 @@
+n = int(input("Enter a number: "))
+
+if n % 3 == 0:
+
+    last_digit = n % 10
+    if last_digit % 4 == 0:
+        print("Number is divisible by 3 and last digit divisible by 4")
+    else:
+        print("Number is divisible by 3 but last digit not divisible by 4")
+else:
+    print("Number is not divisible by 3")

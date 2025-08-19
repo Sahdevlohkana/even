@@ -1,0 +1,10 @@
+#you are given 3 itegers angles of a triangle .tell whether the triangel is valid or not
+
+angle1 =int(input("enter the number 1"))
+angle2 =int(input("enter the number 2"))
+angle3=int(input("enter the number 3"))
+
+if (angle1 + angle2 + angle3==180):
+     print ("triangle is valid")
+else:
+     print("triangle is not valid")

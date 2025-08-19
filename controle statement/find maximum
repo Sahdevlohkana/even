@@ -1,0 +1,6 @@
+#find maximum
+a=int(input("enter the number1"))
+b=int(input("enter the number2"))
+
+maximum=max(a,b)
+print(maximum)

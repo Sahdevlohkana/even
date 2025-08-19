@@ -1,0 +1,9 @@
+#1find minimum number among three number
+
+
+a=int(input("enter the number 1"))
+b=int(input("enter the number 2"))
+c=int(input("enter the number 3"))
+
+minimum=min(a,b,c)
+print (minimum)

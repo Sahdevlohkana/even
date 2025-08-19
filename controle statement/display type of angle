@@ -1,0 +1,17 @@
+# Read three angles from the user
+a = float(input("Enter first angle: "))
+b = float(input("Enter second angle: "))
+c = float(input("Enter third angle: "))
+
+if a + b + c == 180 and a > 0 and b > 0 and c > 0:
+    # Right triangle: One angle exactly 90
+    if a == 90 or b == 90 or c == 90:
+        print("Right triangle")
+    # Obtuse triangle: One angle greater than 90
+    elif a > 90 or b > 90 or c > 90:
+        print("Obtuse triangle")
+    # Acute triangle: All angles less than 90
+    else:
+        print("Acute triangle")
+else:
+    print("Invalid angles! The sum must be 180 degrees.")
